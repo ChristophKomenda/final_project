@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍋 Little Lemon
+# 🍋 Little Lemon — React Restaurant Website and Meta Front-End Capstone
 
 ### A responsive restaurant experience built with React
 
@@ -169,3 +169,21 @@ I work at the intersection of **frontend development, UX/UI design, and user-cen
 *An educational capstone project. Little Lemon is the fictional restaurant concept used for the learning experience.*
 
 </div>
+
+<!-- github-seo:begin -->
+
+## Related projects
+
+- [Developer portfolio](https://github.com/ChristophKomenda/ChristophKomenda)
+
+## Frequently asked questions — quick answers
+
+### What is the Little Lemon React project?
+
+A fictional restaurant website built as a Meta Front-End Developer Professional Certificate capstone, demonstrating responsive UI and an interactive reservation form.
+
+### Is this a production restaurant booking system?
+
+No. This is a frontend portfolio and learning project, not a production booking or ordering service.
+
+<!-- github-seo:end -->
