@@ -187,3 +187,18 @@ A fictional restaurant website built as a Meta Front-End Developer Professional 
 No. This is a frontend portfolio and learning project, not a production booking or ordering service.
 
 <!-- github-seo:end -->
+
+<!-- github-sponsors:begin -->
+
+## Support open-source development
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ChristophKomenda)
+
+If you find this project useful, consider supporting its continued development, testing, documentation and maintenance.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/ChristophKomenda)
+
+Sponsorship is voluntary and helps support sustainable,
+local-first open-source development.
+
+<!-- github-sponsors:end -->
