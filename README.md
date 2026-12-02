@@ -19,6 +19,15 @@ A portfolio project exploring component-based frontend development, responsive l
 
 ---
 
+<!-- ux-guided-entry -->
+## Explore the project by goal
+
+- **Recruiters and designers:** [User experience and design decisions](#user-experience--design-decisions).
+- **Frontend developers:** [Project structure](#project-structure) and [tech stack](#tech-stack).
+- **Try it locally:** [Getting started](#getting-started), then explore the reservation form.
+
+This capstone demonstrates frontend implementation and interaction design, not a live reservation backend. See [current limitations and next steps](#current-limitations--next-steps).
+
 ## Overview
 
 **Little Lemon** is a React-based restaurant website developed as the final capstone project for the **Meta Front-End Developer Professional Certificate**.
