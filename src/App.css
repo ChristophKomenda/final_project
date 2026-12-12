@@ -621,3 +621,58 @@ footer a:hover {
 
 }
 
+
+/* Accessible navigation and interaction states */
+
+.menu-icon {
+  background: transparent;
+  border: 0;
+  padding: 10px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.reservation-cta {
+  display: inline-block;
+  background: #F4CE14;
+  color: #000;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+.booking-form input:focus-visible,
+.booking-form select:focus-visible {
+  outline: 3px solid #1769AA;
+  outline-offset: 4px;
+}
+
+.booking-form [role="status"] {
+  display: block;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 2px solid #495E57;
+  border-radius: 8px;
+}
+
+@media (min-width: 1280px) {
+  .nav-links.visible {
+    position: static;
+    flex-direction: row;
+    background: transparent;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

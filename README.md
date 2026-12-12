@@ -8,12 +8,17 @@
 
 A portfolio project exploring component-based frontend development, responsive layouts, intuitive navigation, and a table reservation interface for a fictional Mediterranean restaurant in Chicago.
 
-[Explore the code](https://github.com/ChristophKomenda/final_project/tree/main/src) · [View the booking form](https://github.com/ChristophKomenda/final_project/blob/main/src/components/BookingForm.js) · [Connect with me](https://github.com/ChristophKomenda)
+[Explore the code](https://github.com/ChristophKomenda/final_project/tree/main/src) · [View the booking form](https://github.com/ChristophKomenda/final_project/blob/main/src/components/BookingForm.jsx) · [Connect with me](https://github.com/ChristophKomenda)
 
-![React](https://img.shields.io/badge/React-18-149ECA?style=flat-square&logo=react&logoColor=white)
+![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-Responsive-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-6-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-5-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-24-339933?style=flat-square&logo=node.js&logoColor=white)
+![CI](https://github.com/ChristophKomenda/final_project/actions/workflows/ci.yml/badge.svg)
 
 </div>
 
@@ -43,7 +48,7 @@ The project brings together the core skills practiced throughout the program: bu
 | **Project** | Restaurant website and reservation form |
 | **Context** | Meta Front-End Developer capstone |
 | **My role** | Frontend implementation |
-| **Core stack** | React 18, JavaScript, CSS3, React Router 6 |
+| **Core stack** | React 19, JavaScript, CSS3, React Router 7 |
 | **Pages** | Home (`/`) and Booking (`/booking`) |
 | **Focus** | Reusable UI, responsive design, user flow |
 
@@ -78,16 +83,48 @@ These are **implementation choices**, not claims of measured conversion improvem
 
 | Technology | Purpose |
 | --- | --- |
-| **React 18** | Component-based UI rendering and local component state |
+| **React 19** | Component-based UI rendering and local component state |
 | **JavaScript (ES6+)** | Interface logic and menu data |
-| **React Router 6** | Navigation between the home and booking routes |
+| **React Router 7** | Navigation between the home and booking routes |
 | **CSS3** | Layout, styling, and responsive breakpoints |
-| **Create React App** | Development scripts and production build |
-| **React Testing Library / Jest** | Test tooling included in the project setup |
+| **Vite** | Development scripts and production build |
+| **React Testing Library / Vitest** | Automated functional regression tests |
+
+## Engineering quality & sustainability
+
+The original capstone has been modernized while preserving
+its educational purpose and visual identity.
+
+| Quality dimension | Implementation |
+| --- | --- |
+| **Modern architecture** | React 19, React Router 7 and Vite |
+| **Functional reliability** | Eight regression tests with Vitest |
+| **Security maintenance** | npm audit for all dependencies |
+| **Reproducibility** | Locked dependencies and npm ci |
+| **Continuous integration** | Automated tests, build and security checks |
+| **Supply-chain security** | GitHub Actions pinned to commit SHAs |
+| **Dependency maintenance** | Grouped weekly Dependabot updates |
+| **Inclusive interaction** | Keyboard navigation, focus states and reduced motion |
+
+### December 2026 modernization
+
+The legacy Create React App dependency tree was replaced
+with a modern Vite-based architecture.
+
+- **110 to zero reported npm audit vulnerabilities**
+  during local migration validation.
+- Replaced the obsolete starter test with meaningful
+  functional regression tests.
+- Restored the reservation form as an explicitly
+  non-production demonstration.
+- Introduced automated quality and security checks.
+
+These results describe the validated modernization
+snapshot, not a guarantee of permanent security.
 
 ## Getting started
 
-**Requirements:** Node.js and npm installed locally.
+**Requirements:** Node.js and npm cied locally.
 
 ```bash
 # Clone the repository
@@ -97,7 +134,7 @@ git clone https://github.com/ChristophKomenda/final_project.git
 cd final_project
 
 # Install dependencies
-npm install
+npm ci
 
 # Start the development server
 npm start
@@ -110,10 +147,10 @@ Open **http://localhost:3000** in your browser.
 ```bash
 npm start       # Start the local development server
 npm run build   # Create an optimized production build
-npm test        # Start the test runner
+npm test        # Run automated regression tests
 ```
 
-**Testing note:** The existing `src/App.test.js` is still the default Create React App example and looks for text that is no longer present in the application. It should be replaced with tests for the actual components before considering the test suite passing.
+**Testing:** Eight automated regression tests cover routing, form validation, reservation previews and navigation interactions.
 
 ## Project structure
 
@@ -122,20 +159,20 @@ final_project/
 ├── public/                 # Public assets and HTML shell
 ├── src/
 │   ├── components/
-│   │   ├── Banner.js       # Restaurant introduction and reservation CTA
-│   │   ├── BookingForm.js  # Reservation form fields
-│   │   ├── BookingPage.js  # Booking route view
-│   │   ├── Footer.js       # Footer and supporting links
-│   │   ├── Header.js       # Brand header
-│   │   ├── Main.js         # Route configuration
-│   │   ├── Menu.js         # Featured dish cards
-│   │   └── Nav.js          # Responsive navigation
+│   │   ├── Banner.jsx       # Restaurant introduction and reservation CTA
+│   │   ├── BookingForm.jsx  # Reservation form fields
+│   │   ├── BookingPage.jsx  # Booking route view
+│   │   ├── Footer.jsx       # Footer and supporting links
+│   │   ├── Header.jsx       # Brand header
+│   │   ├── Main.jsx         # Route configuration
+│   │   ├── Menu.jsx         # Featured dish cards
+│   │   └── Nav.jsx          # Responsive navigation
 │   ├── images/             # Project image assets
 │   ├── recipes.js          # Menu item data
-│   ├── App.js              # Main application composition
+│   ├── App.jsx              # Main application composition
 │   ├── App.css             # Component and responsive styles
-│   ├── App.test.js         # Existing starter test
-│   └── index.js            # App entry point and BrowserRouter
+│   ├── App.test.jsx         # Functional regression tests
+│   └── index.jsx            # App entry point and BrowserRouter
 ├── package.json
 └── README.md
 ```
@@ -144,11 +181,11 @@ final_project/
 
 This is an educational capstone, and some elements are intentionally **not presented as production functionality**:
 
-- **Booking submission:** The form collects input, but does not currently connect to a reservation API, persist bookings, or display a completed confirmation flow.
-- **Booking form behavior:** Available times are static; occasion options and the submission handler need additional implementation.
+- **Booking submission:** A local reservation preview is available. No booking API or persistent reservation storage is connected.
+- **Booking form behavior:** Available times are static and do not represent live availability.
 - **Navigation and ordering:** Several navigation links and ordering buttons are placeholders rather than complete user journeys.
-- **Accessibility:** The mobile menu toggle, image alternative text, keyboard interaction, and form feedback would benefit from a dedicated accessibility review.
-- **Automated tests:** The starter test should be replaced with meaningful route, navigation, and form tests.
+- **Accessibility:** Keyboard-operable navigation, visible focus indicators and reduced-motion support are implemented. A comprehensive accessibility audit remains future work.
+- **Automated tests:** Functional regression tests are implemented. Browser-level and visual regression tests remain future work.
 
 These would be the natural priorities for a future iteration of the project.
 
